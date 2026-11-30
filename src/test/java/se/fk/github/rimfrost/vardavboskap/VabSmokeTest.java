@@ -14,6 +14,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 class VabSmokeTest extends VabTestBase
 {
    private static final String processvyUrl = "/process/vab";
+   private static final String handlaggningInstanceBaseUrl = "http://rimfrost-k8s-handlaggning:8080";
 
    @Test
    void testVabSmoke() throws Exception
@@ -39,6 +40,7 @@ class VabSmokeTest extends VabTestBase
       assertEquals(handlaggningId, rtfMaskinellRequestMessagePayload.getData().getHandlaggningId());
       assertEquals("d4ab4820-68d9-41e0-abe1-cd8f9865d275", rtfMaskinellRequestMessagePayload.getData().getAktivitetId());
       assertEquals(processvyUrl, rtfMaskinellRequestMessagePayload.getData().getProcessvyUrl());
+      assertEquals(handlaggningInstanceBaseUrl, rtfMaskinellRequestMessagePayload.getData().getHandlaggningInstanceBaseUrl());
 
       responderRtfMaskinell.get(topicTimeout, TimeUnit.SECONDS);
 
@@ -50,6 +52,8 @@ class VabSmokeTest extends VabTestBase
       assertEquals("c58dd666-b3c1-4a30-91b8-76c3495668c6",
             rtfManuellKompletteringRequestMessagePayload.getData().getAktivitetId());
       assertEquals(processvyUrl, rtfManuellKompletteringRequestMessagePayload.getData().getProcessvyUrl());
+      assertEquals(handlaggningInstanceBaseUrl,
+            rtfManuellKompletteringRequestMessagePayload.getData().getHandlaggningInstanceBaseUrl());
 
       responderRtfManuellKomplettering.get(topicTimeout, TimeUnit.SECONDS);
 
@@ -60,6 +64,7 @@ class VabSmokeTest extends VabTestBase
       assertEquals(handlaggningId, rtfManuellRequestMessagePayload.getData().getHandlaggningId());
       assertEquals("c58dd666-b3c1-4a30-91b8-76c3495668c6", rtfManuellRequestMessagePayload.getData().getAktivitetId());
       assertEquals(processvyUrl, rtfManuellRequestMessagePayload.getData().getProcessvyUrl());
+      assertEquals(handlaggningInstanceBaseUrl, rtfManuellRequestMessagePayload.getData().getHandlaggningInstanceBaseUrl());
 
       responderRtfManuell.get(topicTimeout, TimeUnit.SECONDS);
 
@@ -70,6 +75,7 @@ class VabSmokeTest extends VabTestBase
       assertEquals(handlaggningId, bekraftaBeslutRequestMessagePayload.getData().getHandlaggningId());
       assertEquals("8cde2355-aea5-4951-916f-08319b2f1e99", bekraftaBeslutRequestMessagePayload.getData().getAktivitetId());
       assertEquals(processvyUrl, bekraftaBeslutRequestMessagePayload.getData().getProcessvyUrl());
+      assertEquals(handlaggningInstanceBaseUrl, bekraftaBeslutRequestMessagePayload.getData().getHandlaggningInstanceBaseUrl());
 
       responderBekraftaBeslut.get(topicTimeout, TimeUnit.SECONDS);
 
