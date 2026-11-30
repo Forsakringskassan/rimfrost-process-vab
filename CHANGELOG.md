@@ -2,6 +2,17 @@
 
 Changelog of rimfrost-process-vab.
 
+## 0.2.0 (2026-11-30)
+
+### Features
+
+-  Add support for setting handlaggningInstanceBaseUrl ([cfbdc](https://github.com/Forsakringskassan/rimfrost-process-vab/commit/cfbdc159adfd541) Lars Persson)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([fa3c9](https://github.com/Forsakringskassan/rimfrost-process-vab/commit/fa3c9b0e399a04f) renovate[bot])  
+## rimfrost-1_3 (2026-11-20)
+
 ## 0.1.4 (2026-11-20)
 
 ### Bug Fixes
