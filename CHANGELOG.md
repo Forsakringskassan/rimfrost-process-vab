@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-process-vab.
 
+## 0.2.1 (2026-12-04)
+
+### Bug Fixes
+
+-  Bump dependencies ([47e9f](https://github.com/Forsakringskassan/rimfrost-process-vab/commit/47e9fda1c0ba916) Lars Persson)  
+
 ## 0.2.0 (2026-11-30)
 
 ### Features
